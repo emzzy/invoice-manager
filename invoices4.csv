@@ -1,0 +1,6 @@
+number,amount,date_posted,supplier_reference,supplier_name,supplier_company_number,currency
+6163421,3037.89,2025-06-15,CRT3,Todd Ltd,00006331055,USD
+INV-7962341,-2007.91,2025-06-20,BET2,"Craig, Thomas and Ellis",GB00005932426,USD
+INV-5072988,7476.37,2025-06-13,ALP1,Ayala Inc,00008010420,GBP
+INV-4782333,4942.12,2026-06-25,BET2,"Craig, Thomas and Ellis",GB00005932426,USD
+INV6863412,873.33,2025-06-11,CRT3,Todd Ltd,00006331055,EUR
