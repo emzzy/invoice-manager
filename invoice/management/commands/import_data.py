@@ -35,13 +35,12 @@ class Command(BaseCommand):
                 "company_number": row[5],
             },
         )
-
-        Invoice.objects.get_or_create(
+        
+        Invoice.objects.update_or_create(
             number=row[0],
             supplier=supplier,
             defaults={
                 "amount": row[1],
-                
-                "date_posted": datetime.strptime(row[2], "%Y-%m-%d").date(),
+                "date_posted": datetime.strptime(row[2], "%Y-%m-%d").date(),                
             },
         )
