@@ -38,7 +38,7 @@ class Command(BaseCommand):
         
         Invoice.objects.update_or_create(
             number=row[0],
-            supplier=supplier,
+            #supplier=supplier,
             defaults={
                 "amount": row[1],
                 "date_posted": datetime.strptime(row[2], "%Y-%m-%d").date(),                
